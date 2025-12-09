@@ -1,0 +1,140 @@
+/* RESET BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2c2c4a);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* HEADER / NAV */
+header {
+    width: 100%;
+    background-color: #121220;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+nav fieldset {
+    border: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav button {
+    background-color: #2f80ed;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    transition: 0.3s ease;
+}
+
+nav button a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+nav button:hover {
+    background-color: #256ad1;
+    transform: translateY(-2px);
+}
+
+/* MAIN */
+main {
+    background-color: #18182a;
+    margin-top: 60px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+main h1 {
+    margin-bottom: 25px;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+}
+
+label {
+    text-align: left;
+    font-size: 0.9em;
+    opacity: 0.85;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    background-color: #2a2a42;
+    color: white;
+}
+
+input:focus {
+    outline: 2px solid #2f80ed;
+}
+
+/* BUTTONS */
+input[type="submit"],
+input[type="reset"],
+main button {
+    background-color: #2f80ed;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+main button:hover {
+    background-color: #256ad1;
+    transform: translateY(-2px);
+}
+
+/* MESSAGGI */
+p {
+    margin-bottom: 15px;
+    font-size: 1em;
+}
+
+p[style*="color:green"] {
+    color: #5eff8b !important;
+}
+
+p[style*="color:red"] {
+    color: #ff6b6b !important;
+}
+
+/* FOOTER */
+footer {
+    margin-top: auto;
+    padding: 20px;
+    font-size: 0.9em;
+    opacity: 0.7;
+}
